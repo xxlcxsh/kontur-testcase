@@ -1,0 +1,2 @@
+# Разбор вложенной разметки MediaWiki.
+mwparserfromhell==0.7.2

@@ -1,0 +1,389 @@
+{
+  "source": "data\\raw\\articles\\articles_raw_1000.jsonl",
+  "records": 1000,
+  "file_quality": {
+    "blank_lines": 0,
+    "malformed_lines": 0,
+    "malformed_examples": []
+  },
+  "schema": {
+    "expected_fields": [
+      "page_id",
+      "title",
+      "text",
+      "revision_timestamp"
+    ],
+    "present": {
+      "page_id": 1000,
+      "title": 1000,
+      "text": 1000,
+      "revision_timestamp": 1000
+    },
+    "missing": {
+      "page_id": 0,
+      "title": 0,
+      "text": 0,
+      "revision_timestamp": 0
+    },
+    "null_or_empty": {},
+    "types": {
+      "page_id": {
+        "str": 1000
+      },
+      "title": {
+        "str": 1000
+      },
+      "text": {
+        "str": 1000
+      },
+      "revision_timestamp": {
+        "str": 1000
+      }
+    },
+    "extra_fields": {}
+  },
+  "duplicates": {
+    "duplicate_page_id_values": 0,
+    "duplicate_page_id_records": 0,
+    "duplicate_title_values": 0,
+    "duplicate_title_records": 0,
+    "duplicate_text_groups": 0,
+    "duplicate_text_records": 0,
+    "page_id_examples": {},
+    "title_examples": {}
+  },
+  "lengths": {
+    "title_chars": {
+      "min": 3,
+      "p25": 12.0,
+      "median": 18.0,
+      "p75": 27.0,
+      "p95": 41.0,
+      "max": 82,
+      "mean": 20.12
+    },
+    "text_chars": {
+      "min": 106,
+      "p25": 2296.25,
+      "median": 4409.5,
+      "p75": 8232.25,
+      "p95": 29046.6,
+      "max": 129733,
+      "mean": 7860.81
+    },
+    "text_words": {
+      "min": 9,
+      "p25": 260.75,
+      "median": 547.5,
+      "p75": 1101.75,
+      "p95": 4029.15,
+      "max": 21011,
+      "mean": 1045.48
+    },
+    "text_lines": {
+      "min": 3,
+      "p25": 41.0,
+      "median": 65.0,
+      "p75": 100.25,
+      "p95": 282.05,
+      "max": 2254,
+      "mean": 101.05
+    },
+    "sections": {
+      "min": 0,
+      "p25": 2.0,
+      "median": 4.0,
+      "p75": 6.0,
+      "p95": 14.0,
+      "max": 199,
+      "mean": 5.28
+    }
+  },
+  "revision_timestamps": {
+    "valid": 1000,
+    "invalid_or_missing": 0,
+    "min": "2008-01-09T09:03:57+00:00",
+    "max": "2026-09-30T10:46:37+00:00",
+    "invalid_examples": []
+  },
+  "wikitext": {
+    "occurrences": {
+      "template_openings": 24617,
+      "internal_links": 43409,
+      "external_links": 1980,
+      "references": 6487,
+      "html_comments": 1358,
+      "html_tags": 17781,
+      "wiki_tables": 352,
+      "files": 761,
+      "categories": 3213,
+      "list_items": 11307,
+      "magic_words": 5
+    },
+    "articles_with_feature": {
+      "template_openings": 999,
+      "internal_links": 1000,
+      "external_links": 551,
+      "references": 650,
+      "html_tags": 752,
+      "files": 268,
+      "categories": 844,
+      "list_items": 870,
+      "wiki_tables": 130,
+      "html_comments": 144,
+      "magic_words": 5
+    },
+    "heading_levels": {
+      "2": 4092,
+      "3": 1014,
+      "4": 170,
+      "5": 2
+    },
+    "top_templates": [
+      {
+        "value": "Cite web",
+        "count": 1600
+      },
+      {
+        "value": "cite web",
+        "count": 1444
+      },
+      {
+        "value": "!",
+        "count": 975
+      },
+      {
+        "value": "Население",
+        "count": 745
+      },
+      {
+        "value": "флаг",
+        "count": 742
+      },
+      {
+        "value": "sfn",
+        "count": 699
+      },
+      {
+        "value": "примечания",
+        "count": 667
+      },
+      {
+        "value": "книга",
+        "count": 590
+      },
+      {
+        "value": "Wayback",
+        "count": 554
+      },
+      {
+        "value": "iw",
+        "count": 490
+      },
+      {
+        "value": "lang-en",
+        "count": 438
+      },
+      {
+        "value": "nts",
+        "count": 345
+      },
+      {
+        "value": "ГандболМ",
+        "count": 319
+      },
+      {
+        "value": "y",
+        "count": 316
+      },
+      {
+        "value": "ref",
+        "count": 303
+      },
+      {
+        "value": "ВФильме",
+        "count": 283
+      },
+      {
+        "value": "coord-simple",
+        "count": 278
+      },
+      {
+        "value": "Флаг",
+        "count": 268
+      },
+      {
+        "value": "formatnum:",
+        "count": 260
+      },
+      {
+        "value": "статья",
+        "count": 191
+      }
+    ],
+    "top_categories": [
+      {
+        "value": "Персоналии по алфавиту",
+        "count": 16
+      },
+      {
+        "value": "Члены КПСС",
+        "count": 9
+      },
+      {
+        "value": "Фильмы на английском языке",
+        "count": 5
+      },
+      {
+        "value": "Районы округа Вила-Реал",
+        "count": 5
+      },
+      {
+        "value": "Сражения по алфавиту",
+        "count": 5
+      },
+      {
+        "value": "Сельские поселения Башкортостана",
+        "count": 5
+      },
+      {
+        "value": "Реки Нижневартовского района",
+        "count": 4
+      },
+      {
+        "value": "Выпускники актёрского факультета ВГИКа",
+        "count": 4
+      },
+      {
+        "value": "Суда по алфавиту",
+        "count": 4
+      },
+      {
+        "value": "Коммуны Люксембурга",
+        "count": 4
+      },
+      {
+        "value": "Погибшие в боях Великой Отечественной войны",
+        "count": 4
+      },
+      {
+        "value": "Муниципалитеты Саморы",
+        "count": 4
+      },
+      {
+        "value": "Выпускники Военной академии имени М. В. Фрунзе",
+        "count": 3
+      },
+      {
+        "value": "Роды птиц",
+        "count": 3
+      },
+      {
+        "value": "Населённые пункты Сямженского района",
+        "count": 3
+      },
+      {
+        "value": "Фильмы-триллеры США",
+        "count": 3
+      },
+      {
+        "value": "Игры только для Windows",
+        "count": 3
+      },
+      {
+        "value": "Википедия:Биографии современников",
+        "count": 3
+      },
+      {
+        "value": "Похороненные на Новодевичьем кладбище",
+        "count": 3
+      },
+      {
+        "value": "Таксоны растений, названные в честь людей",
+        "count": 3
+      }
+    ],
+    "top_headings": [
+      {
+        "value": "Примечания",
+        "count": 708
+      },
+      {
+        "value": "Ссылки",
+        "count": 547
+      },
+      {
+        "value": "Литература",
+        "count": 234
+      },
+      {
+        "value": "Биография",
+        "count": 184
+      },
+      {
+        "value": "История",
+        "count": 168
+      },
+      {
+        "value": "См. также",
+        "count": 167
+      },
+      {
+        "value": "Население",
+        "count": 105
+      },
+      {
+        "value": "География",
+        "count": 56
+      },
+      {
+        "value": "Награды",
+        "count": 46
+      },
+      {
+        "value": "Сюжет",
+        "count": 28
+      },
+      {
+        "value": "Экономика",
+        "count": 27
+      },
+      {
+        "value": "Семья",
+        "count": 27
+      },
+      {
+        "value": "Источники",
+        "count": 25
+      },
+      {
+        "value": "В ролях",
+        "count": 23
+      },
+      {
+        "value": "Описание",
+        "count": 23
+      },
+      {
+        "value": "Фильмография",
+        "count": 23
+      },
+      {
+        "value": "Достопримечательности",
+        "count": 21
+      },
+      {
+        "value": "Память",
+        "count": 20
+      },
+      {
+        "value": "Личная жизнь",
+        "count": 20
+      },
+      {
+        "value": "Карьера",
+        "count": 19
+      }
+    ]
+  }
+}

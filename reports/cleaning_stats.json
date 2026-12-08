@@ -1,0 +1,40 @@
+{
+  "input": "data\\raw\\articles\\articles_raw_1000.jsonl",
+  "output": "data\\processed\\articles_cleaned.jsonl",
+  "tables_output": "data\\processed\\tables_cleaned.jsonl",
+  "records": 1000,
+  "unique_page_ids": 1000,
+  "empty_texts": [],
+  "total_input_chars": 7860813,
+  "total_output_chars": 3494937,
+  "character_retention": {
+    "min": 0.0084,
+    "p05": 0.1902,
+    "median": 0.4876,
+    "p95": 0.793,
+    "max": 1.0265,
+    "mean": 0.4866
+  },
+  "word_retention": {
+    "min": 0.007,
+    "p05": 0.2012,
+    "median": 0.5258,
+    "p95": 0.8462,
+    "max": 0.9667,
+    "mean": 0.5255
+  },
+  "categories_total": 3213,
+  "sections_total": 4626,
+  "tables_total": 336,
+  "residual_markup_occurrences": {
+    "templates": 0,
+    "wikilinks": 0,
+    "references": 0,
+    "wiki_tables": 0,
+    "html_comments": 0,
+    "categories": 0,
+    "files": 0,
+    "pixel_sizes": 0,
+    "image_filenames": 0
+  }
+}

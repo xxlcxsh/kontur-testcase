@@ -1,0 +1,16 @@
+{
+  "dataset": "Candidate Wikipedia corpus preparation test",
+  "source": "Wikimedia Russian Wikipedia",
+  "source_dump": "ruwiki-latest-pages-articles-multistream",
+  "source_dump_date": "2026-10-01",
+  "source_dataset": "Wikimedia Russian Wikipedia dump",
+  "source_articles": 10000,
+  "sampled_articles": 1000,
+  "sampling_seed": 20261113,
+  "sampling_method": "random.sample",
+  "namespace": 0,
+  "text_format": "raw Wikitext",
+  "preprocessing": false,
+  "sampling_scope": "downloaded prefix of the dump",
+  "output_file": "articles_raw_1000.jsonl"
+}
